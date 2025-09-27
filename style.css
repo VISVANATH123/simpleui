@@ -1,0 +1,71 @@
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+    margin: 0;
+    padding: 40px;
+}
+
+.container {
+    text-align: left;
+    width: 450px;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2rem;
+    color: #ccc;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #333;
+    margin: 10px 0 20px;
+}
+
+.error {
+    color: #ff4d4d;
+    font-weight: bold;
+    visibility: hidden; 
+}
+
+.button-group {
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: 1px solid #fff;
+    margin-right: 10px;
+    border-radius: 5px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+#decrement-btn, #increment-btn {
+    background-color: #fff;
+    color: #000;
+}
+
+#decrement-btn:hover, #increment-btn:hover {
+    background-color: #ddd;
+}
+
+#clear-btn {
+    background-color: #000;
+    color: #fff;
+}
+
+#clear-btn:hover {
+    background-color: #222;
+}
